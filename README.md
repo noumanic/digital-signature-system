@@ -42,7 +42,7 @@ digital-signature-system/
 
 ### **1️⃣ Clone the Repository**
 ```bash
-git clone https://github.com/neuralnouman/digital-signature-system.git
+git clone https://github.com/noumanic/digital-signature-system.git
 cd digital-signature-system
 ```
 
@@ -117,7 +117,7 @@ This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for d
 👤 **Muhammad Nouman Hafeez**  
 📍 **FAST NUCES, Islamabad**  
 📧 [noumanhafeez.nh11@gmail.com](mailto:noumanhafeez.nh11@gmail.com)  
-🔗 [GitHub Profile](https://github.com/neuralnouman)  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/noumanhafeez11nh/)
+🔗 [GitHub Profile](https://github.com/noumanic)  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/neuralnouman/)
 
 ---
